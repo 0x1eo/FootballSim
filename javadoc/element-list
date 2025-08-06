@@ -1,0 +1,10 @@
+pt.estg.lsirc.footballsim
+pt.estg.lsirc.footballsim.game
+pt.estg.lsirc.footballsim.impl.data
+pt.estg.lsirc.footballsim.impl.event
+pt.estg.lsirc.footballsim.impl.league
+pt.estg.lsirc.footballsim.impl.match
+pt.estg.lsirc.footballsim.impl.player
+pt.estg.lsirc.footballsim.impl.simulation
+pt.estg.lsirc.footballsim.impl.team
+pt.estg.lsirc.footballsim.util
